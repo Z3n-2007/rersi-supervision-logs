@@ -1,0 +1,26 @@
+[
+  {
+    "titre": "Échecs de connexion SSH répétés",
+    "gravite": "Moyenne",
+    "source": "vm-labo",
+    "timestamp": "2026-12-12T10:01:05",
+    "statut": "Nouvelle",
+    "details": "5 tentatives échouées détectées en moins de 2 minutes depuis 192.168.1.50"
+  },
+  {
+    "titre": "Arrêt inattendu d'un service critique",
+    "gravite": "Élevée",
+    "source": "vm-labo / nginx",
+    "timestamp": "2026-12-12T10:05:12",
+    "statut": "Nouvelle",
+    "details": "Le service nginx s'est arrêté de manière inattendue"
+  },
+  {
+    "titre": "Modification d'un fichier sensible",
+    "gravite": "Élevée",
+    "source": "vm-labo",
+    "timestamp": "2026-12-12T10:08:45",
+    "statut": "Nouvelle",
+    "details": "L'empreinte SHA-256 du fichier surveillé (/etc/passwd) a changé"
+  }
+]
